@@ -1,0 +1,1 @@
+{"version":3,"file":"GoogleApiLoader.d.ts","sourceRoot":"","sources":["../../src/auth/GoogleApiLoader.ts"],"names":[],"mappings":"AAAA;;;GAGG;AAIH;;GAEG;AACH,wBAAgB,0BAA0B,IAAI,OAAO,CAAC,IAAI,CAAC,CAiD1D;AAED;;GAEG;AACH,wBAAgB,OAAO,2BAEtB;AAED;;GAEG;AACH,wBAAsB,cAAc,CAAC,MAAM,CAAC,EAAE;IAAE,MAAM,CAAC,EAAE,MAAM,CAAA;CAAE,GAAG,OAAO,CAAC,IAAI,CAAC,CAehF"}

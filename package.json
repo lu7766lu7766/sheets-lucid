@@ -1,0 +1,44 @@
+{
+  "name": "sheets-lucid",
+  "version": "0.1.0",
+  "description": "A Vue 3 friendly Google Sheets ORM inspired by AdonisJS Lucid.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "keywords": [
+    "google-sheets",
+    "orm",
+    "vue",
+    "lucid",
+    "typescript"
+  ],
+  "author": "lu7766lu7766",
+  "license": "MIT",
+  "peerDependencies": {
+    "vue": "^3.3.0 || ^3.4.0 || ^3.5.0"
+  },
+  "dependencies": {
+    "gapi-script": "^1.2.0"
+  },
+  "devDependencies": {
+    "@types/gapi": "^0.0.47",
+    "@types/gapi.auth2": "^0.0.61",
+    "@types/gapi.client.sheets": "^4.0.20201031",
+    "typescript": "^5.9.0",
+    "vue": "^3.5.0"
+  }
+}
